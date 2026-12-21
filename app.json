@@ -1,16 +1,9 @@
 {
   "expo": {
     "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#0F766E",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
       "package": "com.gnanawilson.rentbook",
       "predictiveBackGestureEnabled": false
     },
-    "icon": "./assets/icon.png",
     "ios": {
       "bundleIdentifier": "com.gnanawilson.rentbook",
       "supportsTablet": true
@@ -18,16 +11,7 @@
     "name": "RentBook",
     "orientation": "portrait",
     "plugins": [
-      "expo-router",
-      [
-        "expo-splash-screen",
-        {
-          "image": "./assets/splash-icon.png",
-          "imageWidth": 200,
-          "resizeMode": "contain",
-          "backgroundColor": "#0F766E"
-        }
-      ]
+      "expo-router"
     ],
     "primaryColor": "#0F766E",
     "scheme": "rentbook",
@@ -35,8 +19,7 @@
     "userInterfaceStyle": "light",
     "version": "1.0.0",
     "web": {
-      "bundler": "metro",
-      "favicon": "./assets/favicon.png"
+      "bundler": "metro"
     }
   }
 }
